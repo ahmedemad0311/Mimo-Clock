@@ -6,4 +6,4 @@ A digital clock showing seconds, day and date in an Arabic layout and a dark, ea
 
 > ساعة رقمية بتعرض الوقت بالثانية واليوم والتاريخ بعرض عربي وستايل مظلم مريح للعين، وبتتحدث كل ثانية من غير ما تعمل أي حاجة.
 
-Built with plain HTML, CSS and JavaScript: no frameworks, no build step. Part of [Mimo](https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/), 355 live web projects by [Ahmed Qunana](https://github.com/ahmedemad0311).
+Built with plain HTML, CSS and JavaScript: no frameworks, no build step. Part of [Mimo](https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/), 360 live web projects by [Ahmed Qunana](https://github.com/ahmedemad0311).
